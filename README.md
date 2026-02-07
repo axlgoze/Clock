@@ -2,7 +2,7 @@
 
 ---
 
-[Digital Clok ⌚](https://axlgoze.github.io//Clock)
+[Digital Clock ⌚](https://axlgoze.github.io/Clock/)
 
 This project is a visually appealing digital clock that displays the current time in a futuristic design. It solves the problem of creating a simple yet elegant time display for modern web applications. The clock updates every second and is styled to fit a sci-fi aesthetic.
 
@@ -17,9 +17,10 @@ This project is a visually appealing digital clock that displays the current tim
 graph TD
     A[HTML Entry Point] --> B[CSS Styling]
     A --> C[JavaScript Logic]
-    C --> D[Time Formatting]
-    C --> E[DOM Manipulation]
-    E --> F[Dynamic Time Display]
+    C --> D[Clock Class]
+    D --> E[Time Formatting]
+    D --> F[DOM Manipulation]
+    F --> G[Dynamic Time Display]
 ```
 
 ---
@@ -30,7 +31,7 @@ graph TD
 |-----------------|------------------------------|-----------------------------------|
 | **index.html**  | Structure of the clock UI    | Inputs: None, Outputs: DOM nodes |
 | **style.css**   | Styling the clock            | Inputs: None, Outputs: Visual UI |
-| **main.js**     | Clock logic and updates      | Inputs: Date object, Outputs: Time display |
+| **Clock (main.js)** | Encapsulates clock logic   | Inputs: Date object, Outputs: Time display |
 
 ---
 
@@ -50,6 +51,7 @@ The clock will automatically start displaying the current time upon opening the 
 
 ### Design
 - **Separation of Concerns:** HTML, CSS, and JavaScript are separated for clarity and maintainability.
+- **Encapsulation:** The clock logic is encapsulated in a `Clock` class for better modularity and error handling.
 - **Minimal Dependencies:** No external libraries or frameworks are used to keep the project lightweight.
 - **Accessibility:** High contrast colors and large fonts ensure readability.
 
@@ -74,6 +76,7 @@ We welcome contributions that prioritize **Clean Code** and **Readability**. To 
 Currently, there are no automated tests. To manually test:
 1. Open the `index.html` file in your browser.
 2. Verify that the time updates every second and displays correctly.
+3. Check for proper error handling (e.g., missing DOM elements).
 
 ### About me
 
